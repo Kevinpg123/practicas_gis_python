@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "pozos",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::22177" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 1, "nombre": "pozo 1", "estado": "activo" }, "geometry": { "type": "Point", "coordinates": [ 7420194.155506819486618, 7043587.429851164110005 ] } },
+{ "type": "Feature", "properties": { "fid": 2, "nombre": "pozo 2", "estado": "activo" }, "geometry": { "type": "Point", "coordinates": [ 7420672.208031580783427, 7041967.16561265103519 ] } },
+{ "type": "Feature", "properties": { "fid": 3, "nombre": "pozo 3", "estado": "inactivo" }, "geometry": { "type": "Point", "coordinates": [ 7421345.348917679861188, 7041195.81653010006994 ] } }
+]
+}
